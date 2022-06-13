@@ -1,5 +1,3 @@
-# Project History
-
 ## Git 최초 커밋 시 xcodeproj 파일 누락 (20220613)
 
 * 문제 상황 : 기존에 사용하던 gitignore 파일을 사용한 상태로 프로젝트를 생성하고 빌드가 되는지 확인한 다음 최초 커밋을 하였는데, xcodeproj 파일이 누락되었다.
