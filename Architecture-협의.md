@@ -2,7 +2,7 @@
 
 <figure>
     <div style="flow:left">
-        <img alt="Architecture_All" src="https://user-images.githubusercontent.com/65931336/173571707-1b07c6fd-708f-4ac0-8028-a2eb370fff5e.png" width=600px>
+        <img alt="Architecture_All" src="https://user-images.githubusercontent.com/65931336/173571707-1b07c6fd-708f-4ac0-8028-a2eb370fff5e.png" width=550px>
         <img alt="Response Manner" src="https://user-images.githubusercontent.com/65931336/173573770-f0764e01-f5bf-4eb3-9bc7-9cc99ebde165.png" width=400px>
     </div>
     <figcaption>앱 전체 흐름 및 응답 방식</figcaption>
