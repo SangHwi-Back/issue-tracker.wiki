@@ -2,6 +2,7 @@
 
 ## Git Issue
 - [Git 최초 커밋 시 xcodeproj 파일 누락 (20220613)](https://github.com/SangHwi-Back/issue-tracker/wiki/Git-%EC%B5%9C%EC%B4%88-%EC%BB%A4%EB%B0%8B-%EC%8B%9C-xcodeproj-%ED%8C%8C%EC%9D%BC-%EB%88%84%EB%9D%BD-(20220613))
+- [Nothing Compare Issue 해결](https://github.com/SangHwi-Back/issue-tracker/wiki/Nothing-Compare-Issue-%ED%95%B4%EA%B2%B0)
 
 ## Prepare for Project
 - [사전 구조 협의](https://github.com/SangHwi-Back/issue-tracker/wiki/Architecture-%ED%98%91%EC%9D%98) 
