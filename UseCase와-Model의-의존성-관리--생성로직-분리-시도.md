@@ -156,6 +156,7 @@ var container: ContainerWrapper<UseCaseContainer> = ContainerWrapper(container: 
 
 `결론`  
 - 위에서 생겼던 고민과 문제들을 해결 할 수 있다. (생성로직을 변경하지 않고, 추가(regist)만 하면된다)
+- Wrapper 객체까지 추상화를 시켜야 느슨한 결합을 만들 수 있을 것 같지만,, 그렇게 하면 또 추상화할 것이 생기기 때문에 함수의 실행만 대신해주는 Wrapper까지로 만족했다.
 - 구조가 심히 복잡해진다.
 
 `느낀점 및 배운점`
