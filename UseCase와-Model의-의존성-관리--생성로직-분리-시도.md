@@ -118,7 +118,7 @@ struct ContainerWrapper<T: Resolvable> {
     }
     
     func regist<P>(instance: P) {
-        container?.regist(instance: T.self)
+        container?.regist(instance: instance)
     }
     
     func resolve<P>(type:P.Type) -> T.Value? {
