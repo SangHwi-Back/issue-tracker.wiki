@@ -1,6 +1,6 @@
 ## 문제 상황
-- 첫 리뷰 PR을 보내려고 했는데 아무것도 비교할게 없다는 에러와 함께 PR을 보낼 수 없었음.
-![스크린샷 2022-06-15 오후 6 34 27](https://user-images.githubusercontent.com/80263729/173795492-0fd42617-46b7-452b-b23d-4cdb8acf35ef.png)
+- 첫 리뷰 PR을 보내려고 했는데 아무것도 비교할게 없다는 에러와 함께 PR을 보낼 수 없었음.  
+<img width="1032" alt="스크린샷 2022-06-16 오전 12 07 16" src="https://user-images.githubusercontent.com/80263729/173861682-cdd1b845-c9d2-406d-81b5-9defed8a10d4.png">
 
 ## 원인
 - 왜 인지는 모르겠지만 `branch의 연결이 끊어져있었다.`   
