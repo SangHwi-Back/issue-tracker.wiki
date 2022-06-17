@@ -1,6 +1,5 @@
 ## 계기
-흐름이 `View -> ViewModel -> UseCase -> Model`로 생성이 되었다.   
-하지만, 재사용성을 생각하다 보니 ViewModel -> UseCase -> Model로 가는 와중에 `Static메서드` or `싱글톤`을 쓰게 되었다.  
+재사용성을 생각하다 보니 ViewModel -> UseCase -> Model로 가는 와중에 `Static메서드` or `싱글톤`을 쓰게 되었다.  
 - ViewModel
 ~~~swift
     // Simulation Button request REST-API
